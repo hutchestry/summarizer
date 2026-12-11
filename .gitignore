@@ -102,6 +102,7 @@ pip-wheel-metadata/
 *.csv
 *.json
 *.sqlite
+*.sqlite3
 *.db
 
 # Backup archives
